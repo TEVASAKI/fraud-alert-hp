@@ -1,0 +1,37 @@
+:root{--red:#b00020;--ink:#111;--bg:#fffdf7;--line:#222;--soft:#f1ece0}
+*{box-sizing:border-box}
+html{font-size:112.5%;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","BIZ UDPGothic","Yu Gothic","Meiryo",sans-serif;
+  font-size:1.2rem;line-height:1.9;letter-spacing:.02em}
+main,.hero,footer{max-width:40rem;margin:0 auto;padding:0 1.1rem}
+.hero{padding-top:1.5rem;padding-bottom:1.5rem;text-align:center}
+h1{color:var(--red);font-size:2.4rem;line-height:1.35;margin:.3rem 0 1rem}
+h2{font-size:1.6rem;line-height:1.5;margin:0 0 .8rem;border-left:.5rem solid var(--red);padding-left:.7rem}
+.lead{font-size:1.45rem;font-weight:700;margin:.4rem 0}
+.lead.strong{color:var(--red)}
+.small{font-size:1.05rem;margin:.6rem 0}
+section{margin:2.6rem 0}
+table{width:100%;border-collapse:collapse;border:2px solid var(--line)}
+th,td{display:block;text-align:left;padding:.5rem .9rem}
+th{background:var(--soft);font-size:1.25rem;border-top:2px solid var(--line)}
+tr:first-child th{border-top:0}
+th span{display:block;font-size:.95rem;font-weight:400}
+td{font-size:1.4rem;font-weight:700;overflow-wrap:anywhere;color:var(--red);padding-bottom:.8rem}
+.note{font-size:1rem}
+.box{border:3px solid var(--line);border-radius:.6rem;padding:1rem 1.1rem;background:#fff}
+.rules ol{margin:0;padding-left:1.6rem}
+.rules li{margin:.9rem 0;font-size:1.3rem}
+ul{padding-left:0;list-style:none}
+.ng li{border:2px solid var(--red);border-radius:.5rem;padding:.6rem .9rem;margin:.8rem 0;background:#fff}
+.ng q{display:block;font-size:1.3rem;font-weight:700;quotes:"「" "」"}
+.ng span{display:block;font-size:1.05rem;color:var(--red)}
+.big{font-size:1.3rem;font-weight:700;margin:1.5rem 0 0;text-align:center}
+.answer{font-size:2rem;font-weight:700;color:var(--red);text-align:center;margin:.2rem 0;line-height:1.5}
+.plain li{margin:1rem 0;padding-bottom:.8rem;border-bottom:1px dashed #999}
+.money h2{border:0;padding:0;color:var(--red)}
+.tel li{font-size:1.3rem}
+.tel a{font-size:1.8rem;font-weight:700;color:var(--ink)}
+footer{text-align:center;padding-bottom:3rem;font-weight:700}
+a:focus-visible{outline:3px solid #0050d8}
+@media (min-width:640px){th,td{display:table-cell}th{width:45%;border-top:2px solid var(--line)}td{padding-bottom:.5rem}}
