@@ -19,6 +19,7 @@ tr:first-child th{border-top:0}
 th span{display:block;font-size:.95rem;font-weight:400}
 td{font-size:1.4rem;font-weight:700;overflow-wrap:anywhere;color:var(--red);padding-bottom:.8rem}
 .note{font-size:1rem}
+.warn{font-size:1.25rem;margin:1.2rem 0;padding:.8rem 1rem;background:#fff;border:2px solid var(--red);border-radius:.5rem}
 .box{border:3px solid var(--line);border-radius:.6rem;padding:1rem 1.1rem;background:#fff}
 .rules ol{margin:0;padding-left:1.6rem}
 .rules li{margin:.9rem 0;font-size:1.3rem}
